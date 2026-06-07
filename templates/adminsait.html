@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p style="font-size: 30px;" align="right" >
+    Добро пожаловать, {{ name }}!</p>
+        <b>Вход</b>
+
+        <form method="POST">
+        <label for="name">Введите ваше имя:</label>
+        <input type="text" id="name" name="name">
+        <input type="submit" value="Отправить">
+    </form>
+
+<b> база данных товаров 111</b>
+    <table>
+
+        {% for row in rows %}
+        <tr>
+            <td>{{row[0]}}</td>
+             <td>{{row[1]}}</td>
+
+        </tr>
+
+        {{row.category_name}}
+        {% endfor %}
+
+    </table>
+<!--{% for row in rows %}-->
+<!--{{row[1]}}-->
+<!--{% endfor %}-->
+<ul>
+    <li><a href="/tovars">tovars</a></li>
+</ul>
+</body>
+</html>

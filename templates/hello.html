@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Сайт суши</title>
+</head>
+<body>
+<p style="font-size: 50px;" align="center" >
+    <b>Суши сайт </b>
+</p>
+
+<!--С помощью параграфа можно расположить наш текст по центру:<p align="center"> -->
+<!--  По левому краю: <p align="left"> -->
+<!-- По правому краю: <p align="right"> -->
+<!-- Или же обоим краям документа: <p align="justify">Привет мир!!! - здесь нужен текст подлиней чтобы эффект был
+хорошо виден при открытии документа</p> -->
+<p style="font-size: 30px;" align="right" >
+    Добро пожаловать, {{ name }}!</p>
+        <b>Вход</b>
+        <form method="POST">
+        <label>Введите ваше имя:</label>
+        <input type="text" name="name">
+        <input type="submit" value="Отправить">
+
+    </form>
+<p style="font-size: 20px;" align="right" >
+    Корзина </p>
+    <hr>
+
+    <br>
+    <hr>
+<p>{{imageUrl}}</p>
+    <hr>
+<hr>
+    <p align="center" >
+<!--        <img src="{{ imagePlace }}" alt="Наша картинка">-->
+<!--         <img src="{{ url_for('static', filename=imageUrl) }}" />-->
+<!--         <img src="{{ url_for('static', filename=imageUr) }}" />-->
+            <img src="Makijgysi.png">
+          <!-- <a href="/sushi1"><img src="C:\Users\User25\Desktop\картинки для сайта суши\Makijgysi.png" width="50"
+   height="50" alt="Макидзуси"></a> -->
+         <!-- <li><a href="/sushi1"> Суши1</a></li> -->
+    </p>
+
+
+<!--  сделать меню с карточками товаров меню будет в виде таблицы -->
+<!-- в каждой категории товаров у каждого товара при открытии его карточки будет выводиться с базы данных информация об этом товаре -->
+ <!-- то чего о товаре нет в админ сайте то вывести с бд в состав товара в карточке товара-->
+<!--<br></br>-->
+
+<!--<br></br>-->
+<p align="center">
+    Суши3
+</p>
+<!--<br></br>-->
+<!-- <hr></hr>-->
+<b>Вход администратора</b>
+<ul>
+    <li><a href="/adminsait">вход для админа</a></li>
+</ul>
+</body>
+</html>
