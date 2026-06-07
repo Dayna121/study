@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+
+<title>CSS Only Tab Gallery Demo</title>
+<link rel="stylesheet" type="text/css" href="kot.css">
+<script type="text/javascript" src="script.js"></script>
+</head>
+
+<body>
+<h1>Image Gallery</h1>
+
+    <div class="gallery" onclick="openLightbox(event)">
+        <img src="kot1.jpg"
+            alt="Image 1">
+        <img src="kot2.jpg"
+            alt="Image 2">
+        <img src="kot3.jpg"
+            alt="Image 3">
+        <img src="https://assets.codepen.io/210284/flower-9.jpg"
+            alt="Image 4">
+    </div>
+
+    <!-- Lightbox container -->
+    <div id="lightbox">
+        <!-- Close button -->
+        <span id="close-btn" onclick="closeLightbox()">&times;</span>
+
+        <!-- Main lightbox image -->
+        <img id="lightbox-img" src="" alt="lightbox image">
+
+        <!-- Thumbnails container -->
+        <div id="thumbnail-container">
+            <!-- Thumbnails will be added dynamically using JavaScript -->
+        </div>
+
+        <!-- Previous and Next buttons -->
+        <button id="prev-btn" onclick="changeImage(-1)">&lt; Prev</button>
+        <button id="next-btn" onclick="changeImage(1)">Next &gt;</button>
+    </div>
+
+
+</body>
+</html>
