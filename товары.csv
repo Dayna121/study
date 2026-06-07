@@ -1,0 +1,66 @@
+категория;артикул;производитель;тип;тип подключения;интерфейс;чип;поддержка стандартов;макс. частота дискретизации;соотношение сигнал/шум
+звуковая карта;356165;Creative;геймерская;внутренняя;PCIe;Sound Core3D;DTS Connect, Dolby Digital Live;192KHz;116SNR
+звуковая карта;345995;Asus;геймерская;внутренняя;PCI;C-Media CMI8786;;96KHz;105SNR
+звуковая карта;346030;Asus;геймерская;внутренняя;PCIe;C-Media CMI8786;;96KHz;105SNR
+звуковая карта;346235;Creative;обычная;внешняя;USB;X-Fi;EAX Advanced 5.0, Dolby Digital Live;96KHz /†48 кvц (5.1)†/;100SNR
+звуковая карта;347574;Creative;аудиофильская (Hi-Fi);внутренняя;PCIe;E-MU 10K2;EAX;192KHz;106SNR
+звуковая карта;346873;Creative;обычная;внешняя;USB;Creative CA0189-2AG;Dolby Digital Live;96KHz;100SNR
+звуковая карта;346677;Asus;геймерская;внутренняя;PCIe;ASUS AV100;Dolby Digital Live, Dolby Headphone, Dolby Virtual Speaker /†Dolby Pro Logic†/;192KHz;116SNR
+звуковая карта;343021;Asus;обычная;внешняя;USB;C-Media 6632A;Dolby Home Theater v4;192KHz;114SNR
+звуковая карта;347557;Creative;аудиофильская (Hi-Fi);внутренняя;PCIe;;;192KHz;106SNR
+звуковая карта;1183076;Asus;геймерская;внутренняя;PCIe;C-Media 6632AE;;192KHz;110SNR
+звуковая карта;346779;Asus;обычная;внешняя;USB;UA100;Dolby Digital, DirectSound 3D;48KHz;100SNR
+звуковая карта;346205;Creative;геймерская;внутренняя;PCIe;Sound Core3D /†CA0132†/;Dolby Digital Live, DTS, EAX 5.0 HD;192KHz;124SNR
+звуковая карта;931032;Asus;аудиофильская (Hi-Fi);внешняя;PCIe;ASUS AV100;;192KHz;124SNR
+звуковая карта;506003;Asus;обычная;внешняя;USB;C-Media CM6631A;;192KHz;104SNR
+звуковая карта;931018;Asus;аудиофильская (Hi-Fi);внутренняя;PCIe;ASUS AV100;;192KHz;124SNR
+звуковая карта;358277;Hama;обычная;внешняя;USB;;XeaR, Virtual Surround Sound;44.1KHz;
+звуковая карта;346895;Creative;геймерская;внутренняя;PCIe;Sound Core3D;DTS Connect, Dolby Digital Live;192KHz;116SNR
+звуковая карта;346326;Creative;обычная;внешняя;USB;;EAX;48KHz;
+звуковая карта;346046;Asus;геймерская;внутренняя;PCIe;ASUS AV66;DTS;192KHz;107SNR
+звуковая карта;615137;Creative;обычная;внешняя;USB;;;44.1KHz;
+звуковая карта;345984;Asus;геймерская;внутренняя;PCI;ASUS AV200;Dolby Digital, DTS;192KHz;118SNR
+звуковая карта;346827;Creative;обычная;внутренняя;PCI;CA-0106;EAX ADVANCED HD 3.0;96KHz;100SNR
+звуковая карта;346276;AudioQuest;?јѕ;внешняя;USB;Texas Instruments TAS1020;;96KHz;
+звуковая карта;1183114;Creative;обычная;внешняя;USB;BlasterX Acoustic Engine Pro;X-Plus, Scout Mode;96KHz;93SNR
+звуковая карта;615167;Creative;обычная;внешняя;USB;;;96KHz;112SNR
+звуковая карта;358030;Creative;обычная;внешняя;USB;X-Fi;EAX 5.0, OpenAL;44.1KHz;
+звуковая карта;346859;Creative;геймерская;внутренняя;PCIe;Sound Core3D;EAX 5.0 HD;96KHz;102SNR
+звуковая карта;698676;NAD;;внешняя;USB;;;96KHz;80SNR
+звуковая карта;353732;Cambridge;?јѕ;внешняя;USB;ESS9023;;192KHz;103SNR
+звуковая карта;442212;Korg;?јѕ;внешняя;USB;Cirrus Logic CS4398;Core Audio, WDM, DSD;192KHz;105SNR
+звуковая карта;990225;RME;аудиоинтерфейс;внутренняя;PCI;;MME, GSIF;96KHz;
+звуковая карта;647731;C-Media;обычная;внутренняя;PCI /†2.1†/;CMI8738;;48KHz;
+звуковая карта;345979;Asus;геймерская;внутренняя;PCI;ASUS AV100;Dolby Digital Live, Dolby Headphone, Dolby Virtual Speaker /†Dolby Pro Logic†/;192KHz;116SNR
+звуковая карта;990198;RME;аудиоинтерфейс;внутренняя;PCI;;;192KHz;110SNR
+3G / LTE модемы;519416;Huawei;;модем (к устройству);;;;;
+3G / LTE модемы;791478;Creative;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;634505;Asus;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;519673;Huawei;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;519448;Asus;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;952694;Huawei;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;519551;ZTE;;модем (к устройству);;;;;
+3G / LTE модемы;1270019;ZTE;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;615439;NETGEAR;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;829060;ZTE;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;515302;Pantech;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;1248490;NETGEAR;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;519419;Huawei;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;1186516;Creative;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;1265397;Alcatel;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;616608;TP-LINK;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;526013;ARK;;модем (к устройству);;;;;
+3G / LTE модемы;794289;Huawei;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;519409;Huawei;;модем (к устройству);;;;;
+3G / LTE модемы;611627;ZTE;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;408866;TP-LINK;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;1248446;Beeline;;модем (к устройству);;;;;
+3G / LTE модемы;1247831;Tenda;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;1248493;ZTE;;модем (к устройству);;;;;
+3G / LTE модемы;1244155;NETGEAR;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;953927;TP-LINK;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;519701;Huawei;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;519429;Creative;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;408563;Asus;;переносная Wi-Fi точка;;;;;
+3G / LTE модемы;682349;Huawei;;модем (к устройству);;;;;
+3G / LTE модемы;618977;D-Link;;переносная Wi-Fi точка;;;;;
