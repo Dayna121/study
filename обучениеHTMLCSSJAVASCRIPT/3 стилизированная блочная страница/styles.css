@@ -1,0 +1,98 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+h1 {
+    font-family: 'Time New Roman';
+    font-weight: bold;
+    font-size: 30px;
+}
+h2{
+    font-family: 'Time New Roman';
+    font-weight: bold;
+    font:bold 20px verdana, sans-serif
+}
+
+header, section, footer, aside, nav, article, figure, figcaption, hgroup {
+    display:block
+}
+
+body{
+    text-align: center
+}
+#wrapper {
+    width: 400px;
+    margin: 15px auto;
+    text-align: left;
+}
+
+#main_header{
+    background: #7851CD;
+    border: 1px solid;
+    padding: 20px;
+    text-align: center;
+}
+
+#main_menu {
+    background: #5d76cb;
+    padding: 5px 15px;
+
+}
+#main_menu li {
+    display: inline-block;
+    padding: 5px;
+    list-style: none;
+    font: bold 14px 'Time New Roman'
+}
+
+#main_section {
+    float: left;
+    margin: 20px;
+    width: 200px;
+}
+
+#main_aside {
+    float: left;
+    width: 100px;
+    margin: 20px 0;
+    background: #5d76cb;
+}
+
+#main_footer {
+    clear: both;
+    text-align: center;
+    border-top: 3px solid;
+    padding: 10px;
+}
+
+article {
+    background: #968dfc;
+    border: 1px soild;
+    padding: 10px;
+    margin-bottom: 15px
+
+
+}
+
+article footer{
+    text-align: right;
+    margin-top: 5px;
+}
+time {
+    color: grey;
+}
+
+.img_article {
+    width: 180px;
+    height: auto;
+    }
+
+figcaption{
+    font: italic 12px 'Time New Roman'
+}
+
+blockquote {
+    color:#d98dfc;
+    font: bold 13px 'Sans'
+
+}

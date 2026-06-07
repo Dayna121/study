@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <script src="player.js"></script>
+    <title>Видеопроигрыватель</title>
+</head>
+<body>
+    <section id="videoplayer">
+        <video id="media" width="640" height="480" poster="image.png" controls>
+            <source src="video.mp4">
+            <track src="video.vtt" kind="subtitles" label="Русский" default>
+        </video>
+        <nav>
+            <div id="buttons">
+                <button type="button" id="play"> Play</button>
+            </div>
+
+        </nav>
+    </section>
+</body>
+</html>

@@ -1,0 +1,23 @@
+span {font-size: 30px}
+#text1 {font-size: 20px;
+        color: red;}
+
+.text2 {
+    font-size: 15px ;
+    color: blue;
+}
+
+span.text2 {
+    font-size: 30px;
+    font-style: italic;
+    color:green;
+}
+
+p[class] {background-color: #F08080;}
+p[class='text2'] {background-color: #F0C807;}
+
+p[class^='point']:nth-child(1) {background-color: #0000FF }
+p[class^='point']:nth-child(3) {background-color: #FF00FF }
+p[class^='point']:nth-child(5) {background-color: #FF1493 }
+
+p[class^='point']:nth-child(even) {background-color: #00FF00 }

@@ -1,0 +1,26 @@
+#main{
+    text-align: center;
+
+}
+#menu {
+    border: 2px solid black;
+    background: grey;
+}
+
+.img1 {
+    text-align:left;
+     width: 150px;
+}
+.img2 {
+    text-align:right;
+     width: 150px;
+}
+#menu2 {
+    border: 2px solid black;
+    background: grey;
+}
+#second{
+    display: grid;
+    grid-template-columns: 1fr 1fr;  /* две равные колонки */
+    gap: 2rem;
+}

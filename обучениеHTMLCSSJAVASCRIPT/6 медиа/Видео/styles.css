@@ -1,0 +1,12 @@
+body {
+    text-align: center;
+}
+section, nav {
+    display: block;
+
+}
+
+nav{
+    margin: 5px 0px;
+}
+

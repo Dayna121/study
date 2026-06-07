@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пример использования JavaScript 2</title>
+    <script>
+        function showalert(){alert('Щелчок мышки!');}
+        function showalert_over(){alert('Наведение мышки!');}
+        function clickme(){
+            document.getElementsByTagName('p')[0].onclick=showalert;
+            document.getElementById('over').onmouseover=showalert_over;
+        }
+        window.onload=clickme;
+    </script>
+</head>
+<body>
+    <div id="main">
+        <p > Нажми здесь!</p>
+        <p id="over"> Наведение мышки</p>
+    </div>
+
+</body>
+</html>

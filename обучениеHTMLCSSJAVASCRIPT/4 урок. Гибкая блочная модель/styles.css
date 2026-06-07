@@ -1,0 +1,4 @@
+#parentbox{
+    display: box;
+    box-orient: horizontal;
+}
