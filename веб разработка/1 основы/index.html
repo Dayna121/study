@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">-->
+    <meta charset=utf-8>
+    <link rel="stylesheet" href="desing.css">
+    <title>Мой первый сайт</title>
+</head>
+<body bgcolor="yellow" text="purple">
+<h1>
+<b>Смешные картинки</b>
+</h1>
+<img src="we.jpg" width="300" height="200" alt="море">
+<h4>Енотик плавает</h4>
+
+<ul>
+    <li><strong>Картинки с :</strong></li>
+    <li>Котиками</li>
+    <li>Собачками</li>
+    <li>Енотиками</li>
+    <li>Птичками
+    <ul>
+        <li>
+            разного окраса
+        </li>
+    </ul>
+    </li>
+</ul>
+<ol start="3">
+    <li>Первый элемент</li>
+    <li>Второй элемент</li>
+    <li>Третий элемент</li>
+</ol>
+<ol type="A">
+    <li>Первый элемент</li>
+    <li>Второй элемент</li>
+    <li>Третий элемент</li>
+</ol>
+<dl>
+    <dt>Термин 1</dt>
+    <dd>Определение термина 1</dd>
+    <dt>Термин 2</dt>
+    <dd>Определение термина 2</dd>
+</dl>
+    <li><em>smile face </em><img src="smile.jpg" width="50" height="40"> .</li>
+
+<p>Первая строка<br>Вторая строка</p>
+<hr>
+<p class="picture"><img src="cat.jpg"></p>
+<p class="shock">Котик в шоке</p>
+
+
+<!-- Открыть в новой вкладке -->
+<a href="https://example.com" target="_blank">Открыть в новой вкладке</a>
+
+<!-- Добавить подсказку -->
+<a href="https://example.com" title="Посетить Example">Example</a>
+
+<!-- Ссылка на email -->
+<a href="mailto:example@example.com">Отправить email</a>
+
+<!-- Ссылка на телефон -->
+<a href="tel:+1234567890">Позвонить</a>
+
+<!-- Ссылка на якорь (внутри страницы) -->
+<a href="#section1">Перейти к разделу 1</a>
+
+<!-- Якорь (место назначения) -->
+<h2 id="section1">Раздел 1</h2>
+
+<!-- Скачивание файла -->
+<a href="file.pdf" download>Скачать PDF</a>
+
+<figure>
+    <img src="dog.jpg" alt="Описание">
+    <figcaption>Подпись к изображению</figcaption>
+</figure>
+<hr>
+<picture>
+    <source media="(min-width: 650px)" srcset="we.jpg">
+    <source media="(min-width: 465px)" srcset="we.jpg">
+    <img src="we.jpg" alt="Описание">
+</picture>
+
+
+<table>
+    <caption>Название таблицы</caption>
+    <thead>
+        <tr>
+            <th>Заголовок 1</th>
+            <th>Заголовок 2</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Ячейка 1</td>
+            <td>Ячейка 2</td>
+        </tr>
+        <tr>
+            <td>Ячейка 3</td>
+            <td>Ячейка 4</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="2">Итого</td>
+        </tr>
+    </tfoot>
+</table>
+<!-- Объединение ячеек по горизонтали -->
+<td colspan="2">Объединенная ячейка</td>
+
+<!-- Объединение ячеек по вертикали -->
+<td rowspan="2">Объединенная ячейка</td>
+
+<!-- Группировка столбцов для стилизации -->
+<table>
+    <colgroup>
+        <col style="background-color: yellow">
+        <col style="background-color: lightblue">
+    </colgroup>
+    <tr>
+        <td>Ячейка 1</td>
+        <td>Ячейка 2</td>
+    </tr>
+
+</table>
+<hr>
+<form action="/submit" method="post">
+    <label for="name">Имя:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <input type="submit" value="Отправить">
+</form>
+<!-- Текстовое поле -->
+<input type="text" name="username" placeholder="Введите имя пользователя">
+
+<!-- Пароль -->
+<input type="password" name="password" placeholder="Введите пароль">
+
+<!-- Email -->
+<input type="email" name="email" placeholder="example@domain.com">
+
+<!-- Телефон -->
+<input type="tel" name="phone" pattern="[0-9]{10}" placeholder="1234567890">
+
+<!-- Число -->
+<input type="number" name="quantity" min="1" max="100" step="1" value="1">
+
+<!-- Диапазон (слайдер) -->
+<input type="range" name="rating" min="1" max="10" value="5">
+
+<!-- Дата -->
+<input type="date" name="birthdate">
+
+<!-- Время -->
+<input type="time" name="meeting-time">
+
+<!-- Цвет -->
+<input type="color" name="favorite-color" value="#ff0000">
+
+<!-- Флажок (чекбокс) -->
+<input type="checkbox" id="subscribe" name="subscribe" checked>
+<label for="subscribe">Подписаться на рассылку</label>
+
+<!-- Переключатель (радиокнопка) -->
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Мужской</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Женский</label>
+
+<!-- Выпадающий список -->
+<label for="country">Страна:</label>
+<select id="country" name="country">
+    <option value="">Выберите страну</option>
+    <option value="ru">Россия</option>
+    <option value="us">США</option>
+    <option value="gb">Великобритания</option>
+</select>
+
+<!-- Многострочное текстовое поле -->
+<label for="message">Сообщение:</label>
+<textarea id="message" name="message" rows="4" cols="50"></textarea>
+
+<!-- Загрузка файлов -->
+<input type="file" name="document" accept=".pdf,.doc,.docx">
+<input type="file" name="images" accept="image/*" multiple>
+
+<!-- Скрытое поле -->
+<input type="hidden" name="user_id" value="123">
+
+<!-- Кнопка отправки формы -->
+<input type="submit" value="Отправить">
+
+<!-- Кнопка сброса формы -->
+<input type="reset" value="Сбросить">
+
+<!-- Обычная кнопка -->
+<button type="button">Нажми меня</button>
+
+
+
+</body>
+</html>

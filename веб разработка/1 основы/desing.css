@@ -1,0 +1,12 @@
+body { font-family: Courier; }
+h1 {
+ font-size: 32pt;
+ text-align: center;
+}
+p { font-size: 14pt; }
+ul {
+ font-size: 14pt;
+ list-style-type: square;
+ }
+.picture { text-align: center; }
+p.shock { font-size: 24pt; }
