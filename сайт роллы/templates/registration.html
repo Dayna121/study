@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}Регистрация{% endblock %}
+{% block header %}Регистрация{% endblock %}
+{% block body %}
+<table>
+    <tr>
+        <td>
+            <img src="/static/{{ image }}" width="100">
+        </td>
+        <td>
+            <h3>{{ user }}</h3>
+            <form method="post">
+                <p>
+                    <label for="username">Логин:</label>&nbsp;&nbsp;&emsp;
+                    <input type="text" id="username" name="username" required>
+                </p>
+                <p>
+                    <label for="password">Пароль:</label>&emsp;
+                    <input type="text" id="password" name="password" required>
+                </p>
+                {% if info[0] == 0 %}
+                    <h5>&#128274;{{ info[1] }}</h5>
+                {% elif info[0] == 1 %}
+                    <h5>&#9940;{{ info[1] }}</h5>
+                {% endif %}
+                <p>
+                    <button type="submit">Регистрация</button>&nbsp;&nbsp;
+                </p>
+            </form>
+        </td>
+    </tr>
+</table>
+{% endblock %}
