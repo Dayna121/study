@@ -1,0 +1,49 @@
+.block1{
+     text-align: center;
+     display: inline;
+     position: relative;
+     top: 0%;
+     place-items: center;
+}
+
+.picture{
+text-align: center;
+}
+
+.d-flex{
+    display: inline;
+    gap: 10px;
+    text-align: center;
+    position: relative;
+
+    transform: translate(-14%, -20%);
+    left: 50%;
+
+}
+
+
+.my-button{
+
+    flex: 1;
+    display: inline;
+    justify-content:
+    align-items: center;
+}
+.block2 {
+    position: static;
+
+    align-items: flex-end;
+    height: -500px; /* Необходимо задать высоту контейнера */
+    border: 1px solid #ccc;
+    button: 30%;
+}
+.text{
+    position: relative;
+    display: block;
+    text-align: left;
+    right: 50%;
+}
+.picture2{
+
+    text-align: right;
+}
